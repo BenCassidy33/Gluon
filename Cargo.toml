@@ -3,7 +3,7 @@ members = ["gluon-macros"]
 resolver = "2"
 
 [package]
-name = "gluon"
+name = "gluon-ipc"
 version = "0.1.0"
 edition = "2024"
 description = "An asynchronous IPC helper."
